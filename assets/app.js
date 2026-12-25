@@ -21,36 +21,23 @@
   });
   show(tabs.find(b => b.id === store.get('path')) || tabs[0]);
 
-  // Будинок: середні ціни в оголошеннях, €/м² (джерела у data/facts.json)
-  const prov = [['Реджо-Калабрія', 6.46, 833], ['Козенца', 7.45, 958], ['Катандзаро', 11.95, 990]];
-  const eur = n => Math.round(n).toLocaleString('uk-UA').replace(/\s/g, '\u00a0') + '\u00a0€';
-  const area = id('area'), saved = store.get('calc');
-  if (saved) { area.value = saved.area; if (saved.buy) id('m-buy').checked = true; }
-  const note = id('calc-note').firstChild;
-  const calc = () => {
-    const buy = id('m-buy').checked, m = +area.value, v = prov.map(p => (buy ? p[2] : p[1]) * m), top = Math.max(...v);
-    id('area-o').value = m;
-    id('bars').innerHTML = prov.map((p, i) => `<div class="bar"><span>${p[0]}</span><i style="width:${v[i] / top * 100}%"></i><b>${eur(v[i])}</b></div>`).join('');
-    note.textContent = (buy ? 'Ціна житла без податків, нотаріуса й ремонту. ' : 'На місяць, без комунальних і застави. ')
-      + 'Рахуємо за середніми цінами в оголошеннях по провінціях, реальна ціна залежить від місця, стану житла й сезону. ';
-    store.set('calc', { area: m, buy });
-  };
-  area.addEventListener('input', calc);
-  $('input[name=mode]').forEach(r => r.addEventListener('change', calc));
-  calc();
-
   // Перші 30 днів
   const done = store.get('steps') || {};
   $('#steps input').forEach(c => { c.checked = !!done[c.id]; c.addEventListener('change', () => { done[c.id] = c.checked; store.set('steps', done); }); });
 
-  // Чати: посилання дає лише автор, порожнє поле означає «ще не відкрито»
-  fetch('data/community.json').then(r => r.json()).then(list => {
-    const ul = id('chats'); ul.textContent = '';
-    for (const c of list) {
-      const li = document.createElement('li'); li.append(c.city);
-      const ok = /^https:\/\/t\.me\//.test(c.url), el = document.createElement(ok ? 'a' : 'span');
-      el.textContent = ok ? 'приєднатися' : 'ще не відкрито'; if (ok) el.href = c.url;
-      li.append(el); ul.append(li);
-    }
-  }).catch(() => { /* лишається список із HTML */ });
+  // Пошук у базі знань
+  const box = id('q'), items = $('#baza details'), n = id('kb-n'), hello = n.textContent;
+  const norm = t => t.toLowerCase().replace(/[’ʼ]/g, "'");
+  const word = w => w.length > 5 ? w.slice(0, -2) : w.length > 4 ? w.slice(0, -1) : w; // відмінки
+  const search = () => {
+    const ws = norm(box.value).split(/\s+/).filter(w => w.length > 1).map(word);
+    let k = 0;
+    items.forEach(d => { const t = norm(d.closest('.topic').firstElementChild.textContent + ' ' + d.textContent), ok = ws.every(w => t.includes(w)); d.hidden = !ok; d.open = ok && ws.length > 0; k += ok; });
+    $('#baza .topic').forEach(t => { t.hidden = !t.querySelector('details:not([hidden])'); });
+    id('kb-none').hidden = k > 0;
+    n.textContent = ws.length ? 'Знайдено відповідей: ' + k : hello;
+  };
+  box.addEventListener('input', search);
+  id('find').addEventListener('submit', e => { e.preventDefault(); search(); id('baza').scrollIntoView(); });
+  $('.chips a, .tags a').forEach(a => a.addEventListener('click', () => { if (box.value) { box.value = ''; search(); } }));
 }
