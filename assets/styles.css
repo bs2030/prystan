@@ -45,9 +45,11 @@ a[data-f]{font-size:14px;white-space:nowrap}a[data-f]::before{content:"("}a[data
 
 .draft{margin:0;padding-block:12px;background:var(--lemon);color:#08303f;font-size:15px}
 
+/* Чому Італія */
+.why{background:var(--deep);color:#fff}.why .lead{color:#cfe9ef}.why .four p{border-color:var(--lemon)}.why i{display:block;font-style:normal;color:#ffc9b8;margin-top:10px;padding-top:10px;border-top:1px solid #ffffff38}
 /* Кому добре */
-.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:36px 64px}
-.who li{padding:13px 0 13px 38px;border-top:1px solid var(--line);position:relative}.who ul{margin-top:20px}
+.who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 64px}@media(max-width:700px){.who{grid-template-columns:minmax(0,1fr)}}
+.who li{padding:13px 0 13px 38px;border-top:1px solid var(--line);position:relative}.who ul{margin-top:20px}.other{grid-column:1/-1;font-size:19px;color:var(--mut);margin:0}
 .who li::before{content:"";position:absolute;left:4px;top:19px;width:16px;height:9px;border:solid var(--link);border-width:0 0 4px 4px;rotate:-45deg}
 .who .no li::before{border:0;height:4px;top:24px;width:18px;background:var(--hot);rotate:none}
 

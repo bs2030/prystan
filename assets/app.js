@@ -5,14 +5,6 @@
                   set(k, v) { try { localStorage.setItem('prystan-' + k, JSON.stringify(v)); } catch { /* сховище недоступне */ } } };
   document.documentElement.classList.add('js');
 
-  // Грядки на малюнку
-  const rows = [[640, 1080, 410, -9], [612, 1120, 446, -9], [588, 1160, 486, -9], [566, 1180, 528, -9]];
-  id('beds').innerHTML = rows.map(([a, b, y, h], r) => Array.from({ length: 11 }, (_, i) => {
-    const t = i / 10, x = a + (b - a) * t, yy = y - 26 * Math.sin(Math.PI * Math.min(t * 0.9 + 0.05, 1)) * 0.75;
-    const fruit = (i + r) % 3 === 0 ? `<circle cx="${x + 7}" cy="${yy - 2}" r="5" fill="var(--boat)"/>` : '';
-    return `<path d="M${x} ${yy + 4}q-15-4-13-19q9 1 13 9q0-13 5-19q7 7 3 19q6-8 14-7q-1 14-14 17Z" fill="var(--leaf)"/>${fruit}`;
-  }).join('')).join('');
-
   // Мій шлях
   const tabs = $('.pick button');
   const show = (t, focus) => {
@@ -39,8 +31,8 @@
     const buy = id('m-buy').checked, m = +area.value, v = prov.map(p => (buy ? p[2] : p[1]) * m), top = Math.max(...v);
     id('area-o').value = m;
     id('bars').innerHTML = prov.map((p, i) => `<div class="bar"><span>${p[0]}</span><i style="width:${v[i] / top * 100}%"></i><b>${eur(v[i])}</b></div>`).join('');
-    note.textContent = (buy ? 'Ціна будинку без податків, нотаріуса й ремонту. ' : 'На місяць, без комунальних і застави. ')
-      + 'Рахуємо за середніми цінами в оголошеннях по провінціях, реальна ціна залежить від села, стану будинку й сезону. ';
+    note.textContent = (buy ? 'Ціна житла без податків, нотаріуса й ремонту. ' : 'На місяць, без комунальних і застави. ')
+      + 'Рахуємо за середніми цінами в оголошеннях по провінціях, реальна ціна залежить від місця, стану житла й сезону. ';
     store.set('calc', { area: m, buy });
   };
   area.addEventListener('input', calc);
