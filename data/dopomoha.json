@@ -1,0 +1,192 @@
+{
+ "patronati": [
+  {
+   "name": "Patronato ACLI",
+   "site": "https://www.patronato.acli.it",
+   "source": "https://lavoro.gov.it/node/13642",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "INCA CGIL",
+   "site": "https://www.inca.it",
+   "source": "https://lavoro.gov.it/node/13642",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "INAS CISL",
+   "site": "https://www.inas.it",
+   "source": "https://lavoro.gov.it/node/13642",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "ITAL UIL",
+   "site": "https://www.italuil.it",
+   "source": "https://lavoro.gov.it/node/13642",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "ENAPA",
+   "site": "https://www.enapa.it",
+   "source": "https://lavoro.gov.it/node/13642",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "50&Più ENASCO",
+   "site": "https://www.50epiu.it/Patronato.aspx",
+   "source": "https://lavoro.gov.it/node/13642",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "EPACA",
+   "site": "https://www.epaca.it",
+   "source": "https://lavoro.gov.it/node/13642",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "EPASA-ITACO",
+   "site": "https://www.epasa-itaco.it",
+   "source": "https://lavoro.gov.it/node/13642",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "INAC",
+   "site": "https://www.inac-cia.it",
+   "source": "https://lavoro.gov.it/node/13642",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "INAPA",
+   "site": "https://www.inapa.it",
+   "source": "https://lavoro.gov.it/node/13642",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "ENCAL-CISAL",
+   "site": "https://www.encalcisal.org",
+   "source": "https://lavoro.gov.it/node/13642",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "EPAS",
+   "site": "https://www.epas.it",
+   "source": "https://lavoro.gov.it/node/13642",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "SIAS",
+   "site": "https://www.patronatosias.it",
+   "source": "https://lavoro.gov.it/node/13642",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "ENASC",
+   "site": "https://www.enasc.it",
+   "source": "https://lavoro.gov.it/node/13642",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "ENAC",
+   "site": "https://www.patronatoenac.it",
+   "source": "https://lavoro.gov.it/node/13642",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "INPAL",
+   "site": "https://www.patronatoinpal.it",
+   "source": "https://lavoro.gov.it/node/13642",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "LABOR",
+   "site": "https://www.patronatolabor.it",
+   "source": "https://lavoro.gov.it/node/13642",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "SBR",
+   "site": "https://www.asgb.org/dienstleistungen/patronat.html",
+   "source": "https://lavoro.gov.it/node/13642",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "SENAS",
+   "site": "https://www.senas.it",
+   "source": "https://lavoro.gov.it/node/13642",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "INAPI",
+   "site": "https://www.inapi.it",
+   "source": "https://lavoro.gov.it/node/13642",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "Tutela Previdenziale",
+   "site": "https://www.tutelaprevidenziale.it",
+   "source": "https://lavoro.gov.it/node/13642",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "SILPA",
+   "site": "https://www.patronatosilpa.it",
+   "source": "https://lavoro.gov.it/node/13642",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "INPAS",
+   "site": "https://www.ilpatronato.it",
+   "source": "https://lavoro.gov.it/node/13642",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "EPAC",
+   "site": "https://www.patronatoepac.it",
+   "source": "https://lavoro.gov.it/node/13642",
+   "checked": "2026-12-25"
+  }
+ ],
+ "pravova_dopomoha": [
+  {
+   "name": "Лінія ARCI та УВКБ ООН для біженців",
+   "helps": "Притулок, правова допомога, соціальні й адміністративні питання. Безкоштовно",
+   "where": "Уся Італія",
+   "phone": "800 905 570",
+   "phone_alt": "+39 351 137 63 35 (WhatsApp, Lycamobile)",
+   "email": "numeroverderifugiati@arci.it",
+   "hours": "пн–пт 9:30–17:00",
+   "languages": "35 мов через посередників",
+   "source": "https://www.jumamap.it/uk/",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "УВКБ ООН, стійка в Римі",
+   "helps": "Поради щодо притулку",
+   "where": "Рим, Largo Leopardi 22",
+   "hours": "вт 9:30–13:00, чт 14:00–17:00",
+   "source": "https://help.unhcr.org/italy/uk/contatta-lunhcr-italia/",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "JumaMap",
+   "helps": "Карта безкоштовних служб: юристи, курси, медицина, житло",
+   "where": "Уся Італія",
+   "languages": "є українська",
+   "source": "https://www.jumamap.it/uk/",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "Avvocato di strada",
+   "helps": "Адвокати-волонтери для людей без житла",
+   "where": "Понад 50 міст, перелік на сайті організації",
+   "source": "https://www.avvocatodistrada.it/wp-content/uploads/2023/09/Advocacy-e-tutela-legale_Tesi.pdf",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "Patrocinio a spese dello Stato",
+   "helps": "Адвокат у суді коштом держави для людей із малим доходом",
+   "where": "Уся Італія, подають через раду адвокатів або суд",
+   "source": "https://www.giustizia.it/giustizia/page/it/patrocinio_a_spese_dello_stato_nei_giudizi_penali?tab=d",
+   "checked": "2026-12-25"
+  }
+ ]
+}
