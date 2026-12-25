@@ -99,17 +99,3 @@
   if (MAIL) { id('mail').action = MAIL; id('mail').method = 'post'; }
   else id('mail').addEventListener('submit', e => { e.preventDefault(); id('mail-st').textContent = 'Перегляд: пошту ще не підключено, адресу нікуди не надіслано.'; });
 }
-
-// Донат. Вікно один раз за візит: через 20 секунд або з половини сторінки. Закрили: мовчить добу, натиснули «Задонатити»: місяць.
-{
-  const pop = document.getElementById('pop'), KEY = 'prystan-donat', start = Date.now();
-  const quiet = d => { try { localStorage.setItem(KEY, Date.now() + d * 864e5); } catch {} };
-  let until = 0, done = false;
-  try { until = +localStorage.getItem(KEY) || 0; } catch {}
-  document.querySelectorAll('[data-donate]').forEach(a => a.addEventListener('click', () => quiet(30)));
-  pop.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', () => pop.close()));
-  pop.addEventListener('click', e => { if (e.target === pop) pop.close(); });
-  // Не перебиваємо того, хто саме друкує в пошуку.
-  const show = () => { if (done || document.hidden || document.activeElement.matches('input')) return; done = true; clearInterval(tick); quiet(1); pop.showModal(); };
-  const tick = until > Date.now() ? 0 : setInterval(() => { const t = Date.now() - start; if (t > 2e4 || t > 5e3 && scrollY + innerHeight > document.documentElement.scrollHeight / 2) show(); }, 1000);
-}
