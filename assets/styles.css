@@ -98,3 +98,17 @@ details{border-top:1px solid var(--line)}summary{cursor:pointer;font-weight:600;
 :root[data-theme=dark] .svoi{color:#fff}.svoi a{color:inherit}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .svoi{color:#fff}}
 footer{background:var(--deep);color:#e6f5f8;padding-block:30px;font-size:15px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 64px}
+
+/* Де дешевше */
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}.seg button{font:600 16px "Golos Text",sans-serif;min-height:46px;padding:0 18px;border:2px solid var(--deep);border-radius:10px;background:none;color:var(--ink);cursor:pointer}.seg [aria-pressed=true]{background:var(--deep);color:#fff}
+.dm{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:20px 56px;align-items:start}
+#map{display:block;width:100%;max-height:640px}#map path{fill:color-mix(in oklab,var(--mapb) var(--t),var(--mapa));stroke:var(--bg);stroke-width:1.5;cursor:pointer}#map path.no{fill:var(--line)}#map path.on{fill:var(--lemon)}
+:root{--mapa:light-dark(#d3edf1,#17414f);--mapb:light-dark(#083f55,#9be3f0)}
+.info{min-height:5.2em}.info b{display:block;font:800 22px Geologica,sans-serif}
+#de-list button{display:grid;grid-template-columns:minmax(0,11.5em) 1fr 5.6em;gap:12px;align-items:center;width:100%;min-height:31px;padding:2px 6px;border:0;border-radius:6px;background:none;color:inherit;font:16px "Golos Text",sans-serif;text-align:left;cursor:pointer}
+#de-list i{height:14px;border-radius:3px;background:var(--deep)}#de-list b{text-align:right;font-variant-numeric:tabular-nums}#de-list button:hover,#de-list .on button{background:var(--lemon);color:#08303f}#de-list .on i,#de-list button:hover i{background:#0a5169}
+.note{color:var(--mut);font-size:15px;max-width:75ch}.top5 li{display:flex;justify-content:space-between;padding:9px 0;border-top:1px solid var(--line)}
+@media(max-width:800px){.dm{grid-template-columns:1fr}#map{max-height:430px}#de-list button{grid-template-columns:minmax(0,9.5em) 1fr 5.2em;font-size:15px;min-height:36px}}
+/* Посібник */
+.shop{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:36px 72px;background:var(--lemon);color:#08303f}.shop[hidden]{display:none}.shop h2{font-size:clamp(24px,2.6vw,32px)}.shop .note{color:#08303f}.shop label{font-weight:600}.shop .find{margin-top:6px}.shop .find input{background:#fff;color:#08303f}.shop .btn{background:#0a5169;color:#fff}
+.price{font:800 44px/1 Geologica,sans-serif;margin:18px 0}
